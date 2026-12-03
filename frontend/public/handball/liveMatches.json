@@ -1,6 +1,559 @@
 {
   "section": "Handball",
-  "scrapedAt": "2026-11-17T14:58:33.167Z",
-  "count": 0,
-  "matches": []
+  "scrapedAt": "2026-12-03T15:22:51.348Z",
+  "count": 23,
+  "matches": [
+    {
+      "id": 1,
+      "matchId": "e4b0a6b6a433",
+      "title": "AGU-Adyif (W) – Dinamo-Sinara (W)",
+      "dateLabel": "3 December",
+      "timeLabel": "14:00",
+      "leagueLabel": "Russia. Women. Super League",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "AGU-Adyif (W)",
+          "logoUrl": "teams/18/ods/14277.gif"
+        },
+        "away": {
+          "name": "Dinamo-Sinara (W)",
+          "logoUrl": "teams/18/ods/14276.gif"
+        }
+      },
+      "score": "31:32",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T13:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "matchId": "66123417e6e1",
+      "title": "Rostislav Hasmanda – Vaclav Dolezal",
+      "dateLabel": "3 December",
+      "timeLabel": "14:30",
+      "leagueLabel": "Czech Republic. Liga Pro",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Rostislav Hasmanda",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Vaclav Dolezal",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "2:3",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T13:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "matchId": "df5bb409e736",
+      "title": "Yan Kanera – Pavel Gireth",
+      "dateLabel": "3 December",
+      "timeLabel": "16:00",
+      "leagueLabel": "Czech Republic. Liga Pro",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Yan Kanera",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Pavel Gireth",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "1:3",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T15:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "matchId": "69fe41ada9a7",
+      "title": "Vladimir Eremin – Konstantin Bystrushkin",
+      "dateLabel": "3 December",
+      "timeLabel": "13:45",
+      "leagueLabel": "Russia. League Pro",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Vladimir Eremin",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Konstantin Bystrushkin",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "1:3",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T12:45:00.000Z"
+    },
+    {
+      "id": 5,
+      "matchId": "e21818dbd3bd",
+      "title": "Alexander Alekseev – Oleg Popov",
+      "dateLabel": "3 December",
+      "timeLabel": "14:15",
+      "leagueLabel": "Russia. League Pro",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Alexander Alekseev",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Oleg Popov",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "3:2",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T13:15:00.000Z"
+    },
+    {
+      "id": 6,
+      "matchId": "ac25ea1ad36c",
+      "title": "Evgeny Kryuchkov – Vitaliy Bazilevskiy",
+      "dateLabel": "3 December",
+      "timeLabel": "14:15",
+      "leagueLabel": "Russia. League Pro",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Evgeny Kryuchkov",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Vitaliy Bazilevskiy",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "2:3",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T13:15:00.000Z"
+    },
+    {
+      "id": 7,
+      "matchId": "55f50488bcb8",
+      "title": "Konstantin Bystrushkin – Evgeny Kryuchkov",
+      "dateLabel": "3 December",
+      "timeLabel": "14:45",
+      "leagueLabel": "Russia. League Pro",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Konstantin Bystrushkin",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Evgeny Kryuchkov",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "3:0",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T13:45:00.000Z"
+    },
+    {
+      "id": 8,
+      "matchId": "0e642ada32f8",
+      "title": "Vitaliy Bazilevskiy – Vladimir Eremin",
+      "dateLabel": "3 December",
+      "timeLabel": "15:15",
+      "leagueLabel": "Russia. League Pro",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Vitaliy Bazilevskiy",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Vladimir Eremin",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "3:1",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T14:15:00.000Z"
+    },
+    {
+      "id": 9,
+      "matchId": "d3915913b553",
+      "title": "Vladimir Eremin – Evgeny Kryuchkov",
+      "dateLabel": "3 December",
+      "timeLabel": "15:45",
+      "leagueLabel": "Russia. League Pro",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Vladimir Eremin",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Evgeny Kryuchkov",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "3:2",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T14:45:00.000Z"
+    },
+    {
+      "id": 10,
+      "matchId": "9b13ac3c04fc",
+      "title": "Konstantin Bystrushkin – Vitaliy Bazilevskiy",
+      "dateLabel": "3 December",
+      "timeLabel": "16:15",
+      "leagueLabel": "Russia. League Pro",
+      "isLive": true,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Konstantin Bystrushkin",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Vitaliy Bazilevskiy",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "0:1",
+      "liveStatus": "live",
+      "startsAt": "2026-12-03T15:15:00.000Z"
+    },
+    {
+      "id": 11,
+      "matchId": "580cce419b33",
+      "title": "Oleksandr Lyman – Serhii Maliuk",
+      "dateLabel": "3 December",
+      "timeLabel": "13:30",
+      "leagueLabel": "Setka Cup",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Oleksandr Lyman",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Serhii Maliuk",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "3:2",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T12:30:00.000Z"
+    },
+    {
+      "id": 12,
+      "matchId": "c190da5c6462",
+      "title": "Grigoriy Kuzmenko – Yaroslav Vorsulyak",
+      "dateLabel": "3 December",
+      "timeLabel": "13:35",
+      "leagueLabel": "Setka Cup",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Grigoriy Kuzmenko",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Yaroslav Vorsulyak",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "1:3",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T12:35:00.000Z"
+    },
+    {
+      "id": 13,
+      "matchId": "8040eb918125",
+      "title": "Roman Horokh – Sergey Ponomarenko",
+      "dateLabel": "3 December",
+      "timeLabel": "14:00",
+      "leagueLabel": "Setka Cup",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Roman Horokh",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Sergey Ponomarenko",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "2:3",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T13:00:00.000Z"
+    },
+    {
+      "id": 14,
+      "matchId": "2afe8c01ffb0",
+      "title": "Daniil Gabrelyan – Yevhenii Holoborodko",
+      "dateLabel": "3 December",
+      "timeLabel": "14:10",
+      "leagueLabel": "Setka Cup",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Daniil Gabrelyan",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Yevhenii Holoborodko",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "3:2",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T13:10:00.000Z"
+    },
+    {
+      "id": 15,
+      "matchId": "0f40df5d905f",
+      "title": "Andrii Lushchyk – Serhii Chuhai",
+      "dateLabel": "3 December",
+      "timeLabel": "14:30",
+      "leagueLabel": "Setka Cup",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Andrii Lushchyk",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Serhii Chuhai",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "1:3",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T13:30:00.000Z"
+    },
+    {
+      "id": 16,
+      "matchId": "3449e521ef2a",
+      "title": "Yaroslav Tebenko – Aleksey Rodin",
+      "dateLabel": "3 December",
+      "timeLabel": "14:35",
+      "leagueLabel": "Setka Cup",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Yaroslav Tebenko",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Aleksey Rodin",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "1:3",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T13:35:00.000Z"
+    },
+    {
+      "id": 17,
+      "matchId": "87edf430dc24",
+      "title": "Vladimir Burylov – Stepan Rejent",
+      "dateLabel": "3 December",
+      "timeLabel": "15:30",
+      "leagueLabel": "Setka Cup",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Vladimir Burylov",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Stepan Rejent",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "1:3",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T14:30:00.000Z"
+    },
+    {
+      "id": 18,
+      "matchId": "5a411980e7db",
+      "title": "Yurii Parahailo – Yaroslav Tebenko",
+      "dateLabel": "3 December",
+      "timeLabel": "15:33",
+      "leagueLabel": "Setka Cup",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Yurii Parahailo",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Yaroslav Tebenko",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "3:1",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T14:33:00.000Z"
+    },
+    {
+      "id": 19,
+      "matchId": "ec3a02cabfc6",
+      "title": "Miroslav Hajek – Lukas Provaznik",
+      "dateLabel": "3 December",
+      "timeLabel": "15:45",
+      "leagueLabel": "Setka Cup",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Miroslav Hajek",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Lukas Provaznik",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "2:3",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T14:45:00.000Z"
+    },
+    {
+      "id": 20,
+      "matchId": "92d085430111",
+      "title": "Ruslan Novak – Aleksey Rodin",
+      "dateLabel": "3 December",
+      "timeLabel": "16:05",
+      "leagueLabel": "Setka Cup",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Ruslan Novak",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Aleksey Rodin",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "3:0",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T15:05:00.000Z"
+    },
+    {
+      "id": 21,
+      "matchId": "b93b0cd50fbb",
+      "title": "Ivan Efimenko – Yevhenii Holoborodko",
+      "dateLabel": "3 December",
+      "timeLabel": "16:10",
+      "leagueLabel": "Setka Cup",
+      "isLive": true,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Ivan Efimenko",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Yevhenii Holoborodko",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "2:0",
+      "liveStatus": "live",
+      "startsAt": "2026-12-03T15:10:00.000Z"
+    },
+    {
+      "id": 22,
+      "matchId": "8f28d7996863",
+      "title": "Team Aurora – Ninjas in Pyjamas",
+      "dateLabel": "3 December",
+      "timeLabel": "14:35",
+      "leagueLabel": "",
+      "isLive": true,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Team Aurora",
+          "logoUrl": "teams/18/ods/33907.gif"
+        },
+        "away": {
+          "name": "Ninjas in Pyjamas",
+          "logoUrl": "teams/18/ods/25373.gif"
+        }
+      },
+      "score": "0:1",
+      "liveStatus": "live",
+      "startsAt": "2026-12-03T13:35:00.000Z"
+    },
+    {
+      "id": 23,
+      "matchId": "5fc92faf76ee",
+      "title": "Magic – SAW Youngsters",
+      "dateLabel": "3 December",
+      "timeLabel": "15:00",
+      "leagueLabel": "CS2. ESL Challenger. Europe",
+      "isLive": true,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Magic",
+          "logoUrl": "teams/18/ods/38312.gif"
+        },
+        "away": {
+          "name": "SAW Youngsters",
+          "logoUrl": "teams/18/ods/16706.gif"
+        }
+      },
+      "score": "1:0",
+      "liveStatus": "live",
+      "startsAt": "2026-12-03T14:00:00.000Z"
+    }
+  ]
 }

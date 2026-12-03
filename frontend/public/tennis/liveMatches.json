@@ -1,214 +1,190 @@
 {
   "section": "Tennis",
-  "scrapedAt": "2026-11-17T14:58:33.167Z",
-  "count": 9,
+  "scrapedAt": "2026-12-03T15:22:51.348Z",
+  "count": 16,
   "matches": [
     {
       "id": 1,
-      "matchId": "5b2427f121a6",
-      "title": "Arthur Fils – Rafael Jodar",
-      "dateLabel": "17 November",
-      "timeLabel": "14:10",
-      "leagueLabel": "ATP Finals. Turin",
-      "isLive": true,
-      "streams": [],
-      "streamCount": 0,
-      "teams": {
-        "home": {
-          "name": "Arthur Fils",
-          "logoUrl": "teams/18/ods/14949.gif"
-        },
-        "away": {
-          "name": "Rafael Jodar",
-          "logoUrl": "teams/18/ods/0.gif"
-        }
-      },
-      "score": "1:1",
-      "liveStatus": "live",
-      "startsAt": "2026-11-17T13:10:00.000Z"
-    },
-    {
-      "id": 2,
-      "matchId": "401b32084d2d",
-      "title": "Hugo Grenier – Harold Mayot",
-      "dateLabel": "17 November",
-      "timeLabel": "13:10",
+      "matchId": "bf32f6d2afa9",
+      "title": "Lui Maxted – Vadym Ursu",
+      "dateLabel": "3 December",
+      "timeLabel": "13:30",
       "leagueLabel": "",
       "isLive": false,
       "streams": [],
       "streamCount": 0,
       "teams": {
         "home": {
-          "name": "Hugo Grenier",
-          "logoUrl": "teams/18/ods/9122.gif"
+          "name": "Lui Maxted",
+          "logoUrl": "teams/18/ods/0.gif"
         },
         "away": {
-          "name": "Harold Mayot",
-          "logoUrl": "teams/18/ods/18722.gif"
+          "name": "Vadym Ursu",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "1:0",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T12:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "matchId": "eb80de3eb853",
+      "title": "Cornea / Boitan – Albot / Yevseyev",
+      "dateLabel": "3 December",
+      "timeLabel": "13:35",
+      "leagueLabel": "",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Cornea / Boitan",
+          "logoUrl": "teams/18/ods/.gif"
+        },
+        "away": {
+          "name": "Albot / Yevseyev",
+          "logoUrl": "teams/18/ods/.gif"
         }
       },
       "score": "1:2",
       "liveStatus": "finished",
-      "startsAt": "2026-11-17T12:10:00.000Z"
+      "startsAt": "2026-12-03T12:35:00.000Z"
     },
     {
       "id": 3,
-      "matchId": "ad486a62fa53",
-      "title": "Maxim Mrva – Kyrian Jacquet",
-      "dateLabel": "17 November",
-      "timeLabel": "15:10",
+      "matchId": "89c9d9395169",
+      "title": "Wehnelt / Duda – De Jonge / Opitz",
+      "dateLabel": "3 December",
+      "timeLabel": "13:45",
       "leagueLabel": "",
-      "isLive": true,
-      "streams": [],
-      "streamCount": 0,
-      "teams": {
-        "home": {
-          "name": "Maxim Mrva",
-          "logoUrl": "teams/18/ods/0.gif"
-        },
-        "away": {
-          "name": "Kyrian Jacquet",
-          "logoUrl": "teams/18/ods/14944.gif"
-        }
-      },
-      "score": "0:1",
-      "liveStatus": "live",
-      "startsAt": "2026-11-17T14:10:00.000Z"
-    },
-    {
-      "id": 4,
-      "matchId": "2b9da35de4ab",
-      "title": "Antoine Ghibaudo – Filippo Moroni",
-      "dateLabel": "17 November",
-      "timeLabel": "15:10",
-      "leagueLabel": "",
-      "isLive": true,
-      "streams": [],
-      "streamCount": 0,
-      "teams": {
-        "home": {
-          "name": "Antoine Ghibaudo",
-          "logoUrl": "teams/18/ods/25876.gif"
-        },
-        "away": {
-          "name": "Filippo Moroni",
-          "logoUrl": "teams/18/ods/0.gif"
-        }
-      },
-      "score": "0:1",
-      "liveStatus": "live",
-      "startsAt": "2026-11-17T14:10:00.000Z"
-    },
-    {
-      "id": 5,
-      "matchId": "1c60029a51cd",
-      "title": "Dalibor Svrcina – Leo Borg",
-      "dateLabel": "17 November",
-      "timeLabel": "13:57",
-      "leagueLabel": "ATP Challenger. Helsinki",
-      "isLive": true,
-      "streams": [],
-      "streamCount": 0,
-      "teams": {
-        "home": {
-          "name": "Dalibor Svrcina",
-          "logoUrl": "teams/18/ods/20682.gif"
-        },
-        "away": {
-          "name": "Leo Borg",
-          "logoUrl": "teams/18/ods/14515.gif"
-        }
-      },
-      "score": "1:1",
-      "liveStatus": "live",
-      "startsAt": "2026-11-17T12:57:00.000Z"
-    },
-    {
-      "id": 6,
-      "matchId": "1397a63e1d4a",
-      "title": "Stefano Travaglia – Luka Mikrut",
-      "dateLabel": "17 November",
-      "timeLabel": "14:15",
-      "leagueLabel": "ATP Challenger. Helsinki",
       "isLive": false,
       "streams": [],
       "streamCount": 0,
       "teams": {
         "home": {
-          "name": "Stefano Travaglia",
-          "logoUrl": "teams/18/ods/8357.gif"
+          "name": "Wehnelt / Duda",
+          "logoUrl": "teams/18/ods/.gif"
         },
         "away": {
-          "name": "Luka Mikrut",
-          "logoUrl": "teams/18/ods/0.gif"
+          "name": "De Jonge / Opitz",
+          "logoUrl": "teams/18/ods/.gif"
         }
       },
-      "score": "2:1",
+      "score": "1:2",
       "liveStatus": "finished",
-      "startsAt": "2026-11-17T13:15:00.000Z"
+      "startsAt": "2026-12-03T12:45:00.000Z"
+    },
+    {
+      "id": 4,
+      "matchId": "1544f7908aad",
+      "title": "Cerny / Szymkowiak – Bar Biryukov / Gulin",
+      "dateLabel": "3 December",
+      "timeLabel": "13:45",
+      "leagueLabel": "",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Cerny / Szymkowiak",
+          "logoUrl": "teams/18/ods/.gif"
+        },
+        "away": {
+          "name": "Bar Biryukov / Gulin",
+          "logoUrl": "teams/18/ods/.gif"
+        }
+      },
+      "score": "0:2",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T12:45:00.000Z"
+    },
+    {
+      "id": 5,
+      "matchId": "f0c2e2d63ef3",
+      "title": "Vrbensky / Karol – Borisyuk / Young",
+      "dateLabel": "3 December",
+      "timeLabel": "14:55",
+      "leagueLabel": "",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Vrbensky / Karol",
+          "logoUrl": "teams/18/ods/.gif"
+        },
+        "away": {
+          "name": "Borisyuk / Young",
+          "logoUrl": "teams/18/ods/.gif"
+        }
+      },
+      "score": "2:0",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T13:55:00.000Z"
+    },
+    {
+      "id": 6,
+      "matchId": "f309d8ebef6b",
+      "title": "Lanik / Hrazdil – /",
+      "dateLabel": "3 December",
+      "timeLabel": "15:10",
+      "leagueLabel": "",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Lanik / Hrazdil",
+          "logoUrl": "teams/18/ods/.gif"
+        },
+        "away": {
+          "name": "/",
+          "logoUrl": "teams/18/ods/.gif"
+        }
+      },
+      "score": "2:0",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T14:10:00.000Z"
     },
     {
       "id": 7,
-      "matchId": "0aaba6fde353",
-      "title": "Lukas Neumayer – Alexander Ritschard",
-      "dateLabel": "17 November",
-      "timeLabel": "15:25",
-      "leagueLabel": "ATP Challenger. Helsinki",
+      "matchId": "fbabd0797e00",
+      "title": "Federico Agustin Gomez – Javier Barranco Cosano",
+      "dateLabel": "3 December",
+      "timeLabel": "16:05",
+      "leagueLabel": "ATP Challenger. Temuco",
       "isLive": true,
       "streams": [],
       "streamCount": 0,
       "teams": {
         "home": {
-          "name": "Lukas Neumayer",
+          "name": "Federico Agustin Gomez",
           "logoUrl": "teams/18/ods/0.gif"
         },
         "away": {
-          "name": "Alexander Ritschard",
-          "logoUrl": "teams/18/ods/9864.gif"
+          "name": "Javier Barranco Cosano",
+          "logoUrl": "teams/18/ods/0.gif"
         }
       },
       "score": "0:0",
       "liveStatus": "live",
-      "startsAt": "2026-11-17T14:25:00.000Z"
+      "startsAt": "2026-12-03T15:05:00.000Z"
     },
     {
       "id": 8,
-      "matchId": "4d7c4c198f16",
-      "title": "Nadia Podoroska (W) – Varvara Lepchenko (W)",
-      "dateLabel": "17 November",
-      "timeLabel": "15:05",
-      "leagueLabel": "WTA. Colina",
+      "matchId": "c9011c8cdd97",
+      "title": "Fernanda Labrana (W) – Darja Semenistaja (W)",
+      "dateLabel": "3 December",
+      "timeLabel": "16:05",
+      "leagueLabel": "WTA. Quito",
       "isLive": true,
       "streams": [],
       "streamCount": 0,
       "teams": {
         "home": {
-          "name": "Nadia Podoroska (W)",
-          "logoUrl": "teams/18/ods/11945.gif"
-        },
-        "away": {
-          "name": "Varvara Lepchenko (W)",
-          "logoUrl": "teams/18/ods/15111.gif"
-        }
-      },
-      "score": "0:0",
-      "liveStatus": "live",
-      "startsAt": "2026-11-17T14:05:00.000Z"
-    },
-    {
-      "id": 9,
-      "matchId": "40bab420c28c",
-      "title": "Irene-Burillo Escorihuela (W) – Darja Semenistaja (W)",
-      "dateLabel": "17 November",
-      "timeLabel": "15:05",
-      "leagueLabel": "WTA. Colina",
-      "isLive": true,
-      "streams": [],
-      "streamCount": 0,
-      "teams": {
-        "home": {
-          "name": "Irene-Burillo Escorihuela (W)",
-          "logoUrl": "teams/18/ods/17185.gif"
+          "name": "Fernanda Labrana (W)",
+          "logoUrl": "teams/18/ods/0.gif"
         },
         "away": {
           "name": "Darja Semenistaja (W)",
@@ -217,7 +193,199 @@
       },
       "score": "0:0",
       "liveStatus": "live",
-      "startsAt": "2026-11-17T14:05:00.000Z"
+      "startsAt": "2026-12-03T15:05:00.000Z"
+    },
+    {
+      "id": 9,
+      "matchId": "928a74bd5894",
+      "title": "Abigail Rencheli (W) – Diletta Cherubini (W)",
+      "dateLabel": "3 December",
+      "timeLabel": "16:08",
+      "leagueLabel": "WTA. Quito",
+      "isLive": true,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Abigail Rencheli (W)",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Diletta Cherubini (W)",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "0:0",
+      "liveStatus": "live",
+      "startsAt": "2026-12-03T15:08:00.000Z"
+    },
+    {
+      "id": 10,
+      "matchId": "680cbcfdd0c4",
+      "title": "Marie Charlotte Vogt (W) – Miriana Tona (W)",
+      "dateLabel": "3 December",
+      "timeLabel": "16:09",
+      "leagueLabel": "WTA. Quito",
+      "isLive": true,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Marie Charlotte Vogt (W)",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Miriana Tona (W)",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "0:0",
+      "liveStatus": "live",
+      "startsAt": "2026-12-03T15:09:00.000Z"
+    },
+    {
+      "id": 11,
+      "matchId": "375254fc15c5",
+      "title": "Fakundo Mena – Lorenzo Claverie",
+      "dateLabel": "3 December",
+      "timeLabel": "16:10",
+      "leagueLabel": "ATP Challenger. Bogota",
+      "isLive": true,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Fakundo Mena",
+          "logoUrl": "teams/18/ods/12249.gif"
+        },
+        "away": {
+          "name": "Lorenzo Claverie",
+          "logoUrl": "teams/18/ods/14699.gif"
+        }
+      },
+      "score": "0:0",
+      "liveStatus": "live",
+      "startsAt": "2026-12-03T15:10:00.000Z"
+    },
+    {
+      "id": 12,
+      "matchId": "afcc49fcf804",
+      "title": "Miguel Tobon – Radu David Turcanu",
+      "dateLabel": "3 December",
+      "timeLabel": "16:10",
+      "leagueLabel": "ATP Challenger. Bogota",
+      "isLive": true,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Miguel Tobon",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Radu David Turcanu",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "0:0",
+      "liveStatus": "live",
+      "startsAt": "2026-12-03T15:10:00.000Z"
+    },
+    {
+      "id": 13,
+      "matchId": "97d0de82b877",
+      "title": "Valerio Aboian – Johan Alexander Rodriguez Rodriguez",
+      "dateLabel": "3 December",
+      "timeLabel": "16:10",
+      "leagueLabel": "ATP Challenger. Bogota",
+      "isLive": true,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Valerio Aboian",
+          "logoUrl": "teams/18/ods/0.gif"
+        },
+        "away": {
+          "name": "Johan Alexander Rodriguez Rodriguez",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "0:0",
+      "liveStatus": "live",
+      "startsAt": "2026-12-03T15:10:00.000Z"
+    },
+    {
+      "id": 14,
+      "matchId": "1a893b93184e",
+      "title": "Carou / Arias – Leite / Couto Loureiro",
+      "dateLabel": "3 December",
+      "timeLabel": "16:10",
+      "leagueLabel": "ATP Challenger. Temuco. Doubles",
+      "isLive": true,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Carou / Arias",
+          "logoUrl": "teams/18/ods/.gif"
+        },
+        "away": {
+          "name": "Leite / Couto Loureiro",
+          "logoUrl": "teams/18/ods/.gif"
+        }
+      },
+      "score": "0:0",
+      "liveStatus": "live",
+      "startsAt": "2026-12-03T15:10:00.000Z"
+    },
+    {
+      "id": 15,
+      "matchId": "90de62239f6a",
+      "title": "Oceane Dodin (W) – Mina Hodzic (W)",
+      "dateLabel": "3 December",
+      "timeLabel": "14:05",
+      "leagueLabel": "WTA. Angers",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Oceane Dodin (W)",
+          "logoUrl": "teams/18/ods/7477.gif"
+        },
+        "away": {
+          "name": "Mina Hodzic (W)",
+          "logoUrl": "teams/18/ods/0.gif"
+        }
+      },
+      "score": "0:2",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T13:05:00.000Z"
+    },
+    {
+      "id": 16,
+      "matchId": "ba5eb02959ea",
+      "title": "Nahimana (W) / Falkowska (W) – Hewitt (W) / Brooks (W)",
+      "dateLabel": "3 December",
+      "timeLabel": "15:49",
+      "leagueLabel": "WTA. Angers. Doubles",
+      "isLive": true,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Nahimana (W) / Falkowska (W)",
+          "logoUrl": "teams/18/ods/.gif"
+        },
+        "away": {
+          "name": "Hewitt (W) / Brooks (W)",
+          "logoUrl": "teams/18/ods/.gif"
+        }
+      },
+      "score": "0:0",
+      "liveStatus": "live",
+      "startsAt": "2026-12-03T14:49:00.000Z"
     }
   ]
 }

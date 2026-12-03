@@ -1,37 +1,13 @@
 {
   "section": "Ice Hockey",
-  "scrapedAt": "2026-11-17T14:58:33.167Z",
-  "count": 13,
+  "scrapedAt": "2026-12-03T15:22:51.348Z",
+  "count": 11,
   "matches": [
     {
       "id": 1,
-      "matchId": "d8f3183feec2",
-      "title": "Sibir – Traktor",
-      "dateLabel": "17 November",
-      "timeLabel": "13:30",
-      "leagueLabel": "KHL",
-      "isLive": false,
-      "streams": [],
-      "streamCount": 0,
-      "teams": {
-        "home": {
-          "name": "Sibir",
-          "logoUrl": "teams/18/ods/160.gif"
-        },
-        "away": {
-          "name": "Traktor",
-          "logoUrl": "teams/18/ods/31393.gif"
-        }
-      },
-      "score": "4:1",
-      "liveStatus": "finished",
-      "startsAt": "2026-11-17T12:30:00.000Z"
-    },
-    {
-      "id": 2,
-      "matchId": "91910fa3dcd6",
-      "title": "Avtomobilist – Spartak M",
-      "dateLabel": "17 November",
+      "matchId": "9be47346a7b2",
+      "title": "Avtomobilist – Traktor",
+      "dateLabel": "3 December",
       "timeLabel": "15:00",
       "leagueLabel": "KHL",
       "isLive": true,
@@ -43,277 +19,253 @@
           "logoUrl": "teams/18/ods/820.gif"
         },
         "away": {
-          "name": "Spartak M",
-          "logoUrl": "teams/18/ods/2.gif"
+          "name": "Traktor",
+          "logoUrl": "teams/18/ods/31393.gif"
         }
       },
-      "score": "0:1",
+      "score": "2:1",
       "liveStatus": "live",
-      "startsAt": "2026-11-17T14:00:00.000Z"
+      "startsAt": "2026-12-03T14:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "matchId": "13c71d90853d",
+      "title": "Metallurg Mg – SKA",
+      "dateLabel": "3 December",
+      "timeLabel": "15:00",
+      "leagueLabel": "KHL",
+      "isLive": true,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Metallurg Mg",
+          "logoUrl": "teams/18/ods/31396.gif"
+        },
+        "away": {
+          "name": "SKA",
+          "logoUrl": "teams/18/ods/31399.gif"
+        }
+      },
+      "score": "2:2",
+      "liveStatus": "live",
+      "startsAt": "2026-12-03T14:00:00.000Z"
     },
     {
       "id": 3,
-      "matchId": "0b015431ff42",
-      "title": "Chelmet – Tambov",
-      "dateLabel": "17 November",
-      "timeLabel": "14:30",
+      "matchId": "95e21e2bca85",
+      "title": "Izhstal – Gornyak-UGMK",
+      "dateLabel": "3 December",
+      "timeLabel": "15:30",
       "leagueLabel": "Russia. VHL",
       "isLive": true,
       "streams": [],
       "streamCount": 0,
       "teams": {
         "home": {
-          "name": "Chelmet",
-          "logoUrl": "teams/18/ods/9613.gif"
+          "name": "Izhstal",
+          "logoUrl": "teams/18/ods/6919.gif"
         },
         "away": {
-          "name": "Tambov",
-          "logoUrl": "teams/18/ods/6446.gif"
-        }
-      },
-      "score": "2:0",
-      "liveStatus": "live",
-      "startsAt": "2026-11-17T13:30:00.000Z"
-    },
-    {
-      "id": 4,
-      "matchId": "4752400736cf",
-      "title": "Gornyak-UGMK – Buran Voronezh",
-      "dateLabel": "17 November",
-      "timeLabel": "14:30",
-      "leagueLabel": "Russia. VHL",
-      "isLive": true,
-      "streams": [],
-      "streamCount": 0,
-      "teams": {
-        "home": {
           "name": "Gornyak-UGMK",
           "logoUrl": "teams/18/ods/17365.gif"
-        },
-        "away": {
-          "name": "Buran Voronezh",
-          "logoUrl": "teams/18/ods/8123.gif"
-        }
-      },
-      "score": "4:1",
-      "liveStatus": "live",
-      "startsAt": "2026-11-17T13:30:00.000Z"
-    },
-    {
-      "id": 5,
-      "matchId": "44dc03c38a7c",
-      "title": "Yuzhny Ural – Kristall",
-      "dateLabel": "17 November",
-      "timeLabel": "14:30",
-      "leagueLabel": "Russia. VHL",
-      "isLive": true,
-      "streams": [],
-      "streamCount": 0,
-      "teams": {
-        "home": {
-          "name": "Yuzhny Ural",
-          "logoUrl": "teams/18/ods/8144.gif"
-        },
-        "away": {
-          "name": "Kristall",
-          "logoUrl": "teams/18/ods/13657.gif"
-        }
-      },
-      "score": "1:0",
-      "liveStatus": "live",
-      "startsAt": "2026-11-17T13:30:00.000Z"
-    },
-    {
-      "id": 6,
-      "matchId": "42fee1e0e085",
-      "title": "Magnitka – Dizel",
-      "dateLabel": "17 November",
-      "timeLabel": "15:00",
-      "leagueLabel": "Russia. VHL",
-      "isLive": true,
-      "streams": [],
-      "streamCount": 0,
-      "teams": {
-        "home": {
-          "name": "Magnitka",
-          "logoUrl": "teams/18/ods/31024.gif"
-        },
-        "away": {
-          "name": "Dizel",
-          "logoUrl": "teams/18/ods/31435.gif"
         }
       },
       "score": "0:1",
       "liveStatus": "live",
-      "startsAt": "2026-11-17T14:00:00.000Z"
+      "startsAt": "2026-12-03T14:30:00.000Z"
+    },
+    {
+      "id": 4,
+      "matchId": "141a49e55017",
+      "title": "JHC Molot – Krasnoyarskiye Rysi",
+      "dateLabel": "3 December",
+      "timeLabel": "15:00",
+      "leagueLabel": "Russia. MHL",
+      "isLive": true,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "JHC Molot",
+          "logoUrl": "teams/18/ods/16716.gif"
+        },
+        "away": {
+          "name": "Krasnoyarskiye Rysi",
+          "logoUrl": "teams/18/ods/35181.gif"
+        }
+      },
+      "score": "0:2",
+      "liveStatus": "live",
+      "startsAt": "2026-12-03T14:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "matchId": "2656feccf215",
+      "title": "Yunost Minsk – Mogilev",
+      "dateLabel": "3 December",
+      "timeLabel": "15:55",
+      "leagueLabel": "Belarus. Extraleague",
+      "isLive": true,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Yunost Minsk",
+          "logoUrl": "teams/18/ods/871.gif"
+        },
+        "away": {
+          "name": "Mogilev",
+          "logoUrl": "teams/18/ods/6741.gif"
+        }
+      },
+      "score": "0:0",
+      "liveStatus": "live",
+      "startsAt": "2026-12-03T14:55:00.000Z"
+    },
+    {
+      "id": 6,
+      "matchId": "58a81c408239",
+      "title": "Almaty – Saryarka",
+      "dateLabel": "3 December",
+      "timeLabel": "15:30",
+      "leagueLabel": "Kazakhstan. Championship",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Almaty",
+          "logoUrl": "teams/18/ods/24851.gif"
+        },
+        "away": {
+          "name": "Saryarka",
+          "logoUrl": "teams/18/ods/35574.gif"
+        }
+      },
+      "score": "0:0",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T14:30:00.000Z"
     },
     {
       "id": 7,
-      "matchId": "621be8076eb4",
-      "title": "Bili Tygri Liberec – Koelner Haie",
-      "dateLabel": "17 November",
-      "timeLabel": "15:00",
-      "leagueLabel": "Champions League",
-      "isLive": true,
-      "streams": [],
-      "streamCount": 0,
-      "teams": {
-        "home": {
-          "name": "Bili Tygri Liberec",
-          "logoUrl": "teams/18/ods/35216.gif"
-        },
-        "away": {
-          "name": "Koelner Haie",
-          "logoUrl": "teams/18/ods/28.gif"
-        }
-      },
-      "score": "1:3",
-      "liveStatus": "live",
-      "startsAt": "2026-11-17T14:00:00.000Z"
-    },
-    {
-      "id": 8,
-      "matchId": "db3075e83b5c",
-      "title": "Torpedo U-K – Kulager",
-      "dateLabel": "17 November",
-      "timeLabel": "14:30",
-      "leagueLabel": "Kazakhstan. Championship",
-      "isLive": true,
-      "streams": [],
-      "streamCount": 0,
-      "teams": {
-        "home": {
-          "name": "Torpedo U-K",
-          "logoUrl": "teams/18/ods/35568.gif"
-        },
-        "away": {
-          "name": "Kulager",
-          "logoUrl": "teams/18/ods/35569.gif"
-        }
-      },
-      "score": "3:0",
-      "liveStatus": "live",
-      "startsAt": "2026-11-17T13:30:00.000Z"
-    },
-    {
-      "id": 9,
-      "matchId": "85f0336ae380",
-      "title": "Aktobe – Gornyak Rudny",
-      "dateLabel": "17 November",
-      "timeLabel": "15:00",
-      "leagueLabel": "Kazakhstan. Championship",
-      "isLive": true,
-      "streams": [],
-      "streamCount": 0,
-      "teams": {
-        "home": {
-          "name": "Aktobe",
-          "logoUrl": "teams/18/ods/9802.gif"
-        },
-        "away": {
-          "name": "Gornyak Rudny",
-          "logoUrl": "teams/18/ods/35572.gif"
-        }
-      },
-      "score": "1:1",
-      "liveStatus": "live",
-      "startsAt": "2026-11-17T14:00:00.000Z"
-    },
-    {
-      "id": 10,
-      "matchId": "0f79048490e2",
-      "title": "Irtysh Pavlodar – Arlan Kokshetau",
-      "dateLabel": "17 November",
-      "timeLabel": "15:00",
-      "leagueLabel": "Kazakhstan. Championship",
-      "isLive": true,
-      "streams": [],
-      "streamCount": 0,
-      "teams": {
-        "home": {
-          "name": "Irtysh Pavlodar",
-          "logoUrl": "teams/18/ods/10094.gif"
-        },
-        "away": {
-          "name": "Arlan Kokshetau",
-          "logoUrl": "teams/18/ods/35570.gif"
-        }
-      },
-      "score": "2:1",
-      "liveStatus": "live",
-      "startsAt": "2026-11-17T14:00:00.000Z"
-    },
-    {
-      "id": 11,
-      "matchId": "c1892ec5c16c",
-      "title": "Plzen U-20 – Slavia Prague U-20",
-      "dateLabel": "17 November",
-      "timeLabel": "14:45",
-      "leagueLabel": "Czech Republic. Extraliga U20",
-      "isLive": true,
-      "streams": [],
-      "streamCount": 0,
-      "teams": {
-        "home": {
-          "name": "Plzen U-20",
-          "logoUrl": "teams/18/ods/28548.gif"
-        },
-        "away": {
-          "name": "Slavia Prague U-20",
-          "logoUrl": "teams/18/ods/31226.gif"
-        }
-      },
-      "score": "2:1",
-      "liveStatus": "live",
-      "startsAt": "2026-11-17T13:45:00.000Z"
-    },
-    {
-      "id": 12,
-      "matchId": "c6f645f6d408",
-      "title": "Progress – Rostov",
-      "dateLabel": "17 November",
-      "timeLabel": "15:30",
+      "matchId": "a808974cb49f",
+      "title": "Rostov – Dizelist",
+      "dateLabel": "3 December",
+      "timeLabel": "16:00",
       "leagueLabel": "Russia. NMHL",
       "isLive": true,
       "streams": [],
       "streamCount": 0,
       "teams": {
         "home": {
-          "name": "Progress",
-          "logoUrl": "teams/18/ods/10857.gif"
-        },
-        "away": {
           "name": "Rostov",
           "logoUrl": "teams/18/ods/6447.gif"
+        },
+        "away": {
+          "name": "Dizelist",
+          "logoUrl": "teams/18/ods/22735.gif"
         }
       },
-      "score": "0:0",
+      "score": "0:3",
       "liveStatus": "live",
-      "startsAt": "2026-11-17T14:30:00.000Z"
+      "startsAt": "2026-12-03T15:00:00.000Z"
     },
     {
-      "id": 13,
-      "matchId": "d111ce014d9e",
-      "title": "Qarmet U-20 – Almaty U-20",
-      "dateLabel": "17 November",
-      "timeLabel": "15:00",
-      "leagueLabel": "Kazakhstan. U20 League",
+      "id": 8,
+      "matchId": "08e40fcf71f7",
+      "title": "Hungary U-20 – Kazakhstan U-20",
+      "dateLabel": "3 December",
+      "timeLabel": "16:00",
+      "leagueLabel": "Friendly Match U-20",
       "isLive": true,
       "streams": [],
       "streamCount": 0,
       "teams": {
         "home": {
-          "name": "Qarmet U-20",
-          "logoUrl": "teams/18/ods/35713.gif"
+          "name": "Hungary U-20",
+          "logoUrl": "teams/18/ods/flag90.gif"
         },
         "away": {
-          "name": "Almaty U-20",
-          "logoUrl": "teams/18/ods/35712.gif"
+          "name": "Kazakhstan U-20",
+          "logoUrl": "teams/18/ods/flag103.gif"
         }
       },
-      "score": "0:2",
+      "score": "0:1",
       "liveStatus": "live",
-      "startsAt": "2026-11-17T14:00:00.000Z"
+      "startsAt": "2026-12-03T15:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "matchId": "e78aebc51f3f",
+      "title": "Zilina U-20 – Poprad U-20",
+      "dateLabel": "3 December",
+      "timeLabel": "14:00",
+      "leagueLabel": "Slovakia. Extraliga U-20",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Zilina U-20",
+          "logoUrl": "teams/18/ods/25129.gif"
+        },
+        "away": {
+          "name": "Poprad U-20",
+          "logoUrl": "teams/18/ods/25122.gif"
+        }
+      },
+      "score": "2:6",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T13:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "matchId": "be6977926f2c",
+      "title": "Spisska Nova Ves U-20 – Trencin U-20",
+      "dateLabel": "3 December",
+      "timeLabel": "14:30",
+      "leagueLabel": "Slovakia. Extraliga U-20",
+      "isLive": true,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Spisska Nova Ves U-20",
+          "logoUrl": "teams/18/ods/31129.gif"
+        },
+        "away": {
+          "name": "Trencin U-20",
+          "logoUrl": "teams/18/ods/25125.gif"
+        }
+      },
+      "score": "2:5",
+      "liveStatus": "live",
+      "startsAt": "2026-12-03T13:30:00.000Z"
+    },
+    {
+      "id": 11,
+      "matchId": "78e7e187d2cf",
+      "title": "Zvolen U-20 – Kosice U-20",
+      "dateLabel": "3 December",
+      "timeLabel": "16:00",
+      "leagueLabel": "Slovakia. Extraliga U-20",
+      "isLive": false,
+      "streams": [],
+      "streamCount": 0,
+      "teams": {
+        "home": {
+          "name": "Zvolen U-20",
+          "logoUrl": "teams/18/ods/25121.gif"
+        },
+        "away": {
+          "name": "Kosice U-20",
+          "logoUrl": "teams/18/ods/25126.gif"
+        }
+      },
+      "score": "0:0",
+      "liveStatus": "finished",
+      "startsAt": "2026-12-03T15:00:00.000Z"
     }
   ]
 }
