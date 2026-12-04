@@ -34,7 +34,6 @@ interface GameCardProps {
   isDarkTheme?: boolean;
   isChampionsLeague?: boolean;
   isCarouselActive?: boolean;
-  showWinChances?: boolean;
   winChances?: WinChances | null;
   muteEnded?: boolean;
 }
@@ -57,7 +56,6 @@ export const GameCard = React.memo<GameCardProps>(({
   isDarkTheme = false,
   isChampionsLeague = false,
   isCarouselActive = true,
-  showWinChances = false,
   winChances = null,
   muteEnded = true,
 }) => {
@@ -143,7 +141,6 @@ export const GameCard = React.memo<GameCardProps>(({
         homeLogoUrl={homeLogoUrl}
         awayLogoUrl={awayLogoUrl}
         flagUrl={flagUrl}
-        showWinChances={showWinChances}
         muteEnded={muteEnded}
         winChances={winChances}
         onToggle={toggleExpanded}

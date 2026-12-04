@@ -1,4 +1,5 @@
 import React from 'react';
+import { TeamVisual } from './TeamVisual';
 
 interface TeamBadgeProps {
   teamName: string;
@@ -18,11 +19,7 @@ export const TeamBadge: React.FC<TeamBadgeProps> = ({
     style={{ borderLeftColor: accentColor || undefined }}
   >
     {visualUrl && (
-      <img
-        src={visualUrl}
-        alt={`${teamName} logo`}
-        className="h-7 w-7 shrink-0 rounded-full border border-black/10 bg-white p-1 object-contain sm:h-8 sm:w-8"
-      />
+      <TeamVisual teamName={teamName} logoUrl={visualUrl} isEnded={false} isDarkTheme={isDarkTheme} size="responsive" />
     )}
     <span className={`min-w-0 truncate text-xs font-black leading-none tracking-tight sm:text-base md:text-lg ${isDarkTheme ? 'text-white' : 'text-slate-950'}`} title={teamName}>
       {teamName}

@@ -33,7 +33,7 @@ export function CompetitionGroup({
   const hasTournamentStages = isFootball && tournamentStageSegments.some((segment) => segment.label);
 
   if (forceList || (!isQualificationSection && !hasTournamentStages)) {
-    return <PlainLeagueSection leagueLabel={leagueLabel} games={games} isDarkTheme={isDarkTheme} showWinChances={forceList} />;
+    return <PlainLeagueSection leagueLabel={leagueLabel} games={games} isDarkTheme={isDarkTheme} />;
   }
 
   if (hasTournamentStages && isToday) {

@@ -1,6 +1,5 @@
 import { MatchTime } from './MatchTime';
 import { TeamVisual } from './TeamVisual';
-import type { WinChances } from '../types/game';
 
 interface CompactGameRowProps {
   timeLabel?: string;
@@ -20,9 +19,7 @@ interface CompactGameRowProps {
   homeLogoUrl?: string | null;
   awayLogoUrl?: string | null;
   flagUrl?: string | null;
-  showWinChances: boolean;
   muteEnded: boolean;
-  winChances?: WinChances | null;
   onToggle: () => void;
 }
 
@@ -46,9 +43,7 @@ export function CompactGameRow({
   homeLogoUrl,
   awayLogoUrl,
   flagUrl,
-  showWinChances,
   muteEnded,
-  winChances,
   onToggle,
 }: CompactGameRowProps) {
   const muted = isDarkTheme ? 'text-slate-400' : 'text-slate-500';
@@ -58,30 +53,11 @@ export function CompactGameRow({
   const nameClass = isDimmed ? muted : isDarkTheme ? 'text-white' : 'text-slate-950';
   const streamLabel = isEnded ? 'Stream over' : hasStreams ? `Watch streams (${streamCount})` : 'No stream';
   const emptyIconClass = isDarkTheme ? 'text-slate-600' : 'text-slate-300';
-  const isUpcoming = !score && !isLive && !isEnded;
-  const shownChances = showWinChances && isUpcoming ? winChances : null;
-
   const middle = score
     ? <span className={`text-center text-base font-black tabular-nums ${nameClass}`}>{score}</span>
     : isLive || isEnded
       ? <span title="Score not available" className={`text-center text-[10px] font-bold uppercase tracking-wide ${muted}`}>N/A</span>
-      : shownChances
-        ? (
-          <span
-            title="Estimated win chances from recent form"
-            aria-label={`Estimated win chances: home ${shownChances.home} percent, away ${shownChances.away} percent`}
-            className="flex w-full flex-col items-center"
-          >
-            <span className="grid w-full grid-cols-[1.75rem_minmax(0,1fr)_1.75rem] items-center gap-1 text-[10px] font-bold leading-none tabular-nums">
-              <span className={`text-right ${shownChances.home >= shownChances.away ? 'text-emerald-500' : muted}`}>{shownChances.home}%</span>
-              <span className={`flex h-1 overflow-hidden rounded-full ${isDarkTheme ? 'bg-white/10' : 'bg-slate-200'}`} aria-hidden="true">
-                <span className="h-full bg-emerald-500" style={{ width: `${shownChances.home}%` }} />
-              </span>
-              <span className={`text-left ${shownChances.away > shownChances.home ? 'text-emerald-500' : muted}`}>{shownChances.away}%</span>
-            </span>
-          </span>
-        )
-        : <span className={`text-center text-xs font-black ${muted}`}>vs</span>;
+      : <span className={`text-center text-xs font-black ${muted}`}>vs</span>;
 
   return (
     <button
@@ -91,10 +67,7 @@ export function CompactGameRow({
       disabled={!canExpand}
       className={`block w-full text-left text-sm ${canExpand ? 'cursor-pointer' : 'cursor-default'}`}
     >
-      <div className={showWinChances
-        ? 'grid grid-cols-[3rem_2.5rem_minmax(0,1fr)_1.75rem_5.5rem_1.75rem_minmax(0,1fr)] items-center gap-2 sm:grid-cols-[3.5rem_3rem_minmax(0,1fr)_1.75rem_6rem_1.75rem_minmax(0,1fr)_8rem]'
-        : 'grid grid-cols-[3rem_2.5rem_minmax(0,1fr)_1.75rem_1.5rem_1.75rem_minmax(0,1fr)] items-center gap-2 sm:grid-cols-[3.5rem_3rem_minmax(0,1fr)_1.75rem_3.5rem_1.75rem_minmax(0,1fr)_8rem]'}
-      >
+      <div className="grid grid-cols-[3rem_2.5rem_minmax(0,1fr)_1.75rem_1.5rem_1.75rem_minmax(0,1fr)] items-center gap-2 sm:grid-cols-[3.5rem_3rem_minmax(0,1fr)_1.75rem_2.5rem_1.75rem_minmax(0,1fr)_8rem]">
         <span className={`whitespace-nowrap text-[10px] tabular-nums sm:text-xs ${isLive || isEnded ? 'font-bold uppercase' : 'col-span-2'} ${isLive ? 'text-rose-500' : isEnded && !muteEnded ? (isDarkTheme ? 'text-emerald-400' : 'text-emerald-700') : muted}`}>
           {isLive ? 'Live' : isEnded ? 'FT' : timeLabel ? <MatchTime label={timeLabel} /> : '--:--'}
         </span>

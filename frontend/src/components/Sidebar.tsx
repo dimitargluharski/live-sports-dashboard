@@ -10,7 +10,7 @@ interface SidebarProps {
 
 const iconProps = { className: 'h-5 w-5', viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 1.7, 'aria-hidden': true } as const;
 
-const PAGES: Array<{ id: Page; label: string; icon: ReactNode }> = [
+const PAGES: Array<{ id: Page; label: string; shortLabel?: string; icon: ReactNode }> = [
   {
     id: 'soccer',
     label: 'Soccer',
@@ -34,6 +34,7 @@ const PAGES: Array<{ id: Page; label: string; icon: ReactNode }> = [
   {
     id: 'hockey',
     label: 'Ice Hockey',
+    shortLabel: 'Hockey',
     icon: (
       <svg {...iconProps}>
         <path strokeLinecap="round" strokeLinejoin="round" d="M6 3l8 14.5h5" />
@@ -84,54 +85,62 @@ const PAGES: Array<{ id: Page; label: string; icon: ReactNode }> = [
 
 export function Sidebar({ activePage, onPageChange, counts = {} }: SidebarProps) {
   const { isDarkTheme, toggleTheme } = useTheme();
-  const idle = isDarkTheme ? 'text-slate-400 hover:bg-white/10 hover:text-white' : 'text-slate-500 hover:bg-black/5 hover:text-slate-900';
+  const idle = isDarkTheme ? 'text-slate-400 hover:bg-white/[0.07] hover:text-white' : 'text-slate-500 hover:bg-slate-100 hover:text-slate-900';
+  const focus = 'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-500';
 
   return (
     <aside
-      className={`fixed inset-y-0 left-0 z-40 flex w-16 flex-col items-center gap-2 border-r py-4 ${
+      className={`fixed inset-y-0 left-0 z-40 flex w-16 flex-col items-center border-r py-3 ${
         isDarkTheme ? 'border-white/10 bg-[#161616]' : 'border-black/10 bg-white'
       }`}
     >
-      <nav aria-label="Pages" className="flex flex-1 flex-col items-center justify-center gap-2">
-        {PAGES.map((page) => {
-          const isActive = page.id === activePage;
-          const count = counts[page.id] ?? 0;
-          const countLabel = page.id === 'results' ? 'finished' : 'live';
-          return (
-            <button
-              key={page.id}
-              type="button"
-              title={count > 0 ? `${page.label} · ${count} ${countLabel}` : page.label}
-              aria-label={count > 0 ? `${page.label}, ${count} ${countLabel}` : page.label}
-              aria-current={isActive ? 'page' : undefined}
-              onClick={() => onPageChange(page.id)}
-              className={`inline-flex h-[3.25rem] w-12 cursor-pointer flex-col items-center justify-center gap-0.5 rounded-lg transition-colors ${
-                isActive ? 'bg-slate-700 text-white' : idle
-              }`}
-            >
-              {page.icon}
-              <span
-                aria-hidden="true"
-                className={`h-3 text-[11px] font-bold leading-3 tabular-nums ${
-                  count === 0
-                    ? 'invisible'
-                    : page.id === 'results'
-                      ? isActive ? 'text-slate-200' : 'text-slate-500'
-                      : isActive || isDarkTheme ? 'text-rose-400' : 'text-rose-600'
+      <nav aria-label="Pages" className="flex min-h-0 w-full flex-1 flex-col overflow-y-auto [scrollbar-width:none]">
+        <div className="my-auto flex flex-col items-center gap-1 py-1">
+          {PAGES.map((page) => {
+            const isActive = page.id === activePage;
+            const count = counts[page.id] ?? 0;
+            const countLabel = page.id === 'results' ? 'finished' : 'live';
+            return (
+              <button
+                key={page.id}
+                type="button"
+                title={count > 0 ? `${page.label} · ${count} ${countLabel}` : page.label}
+                aria-label={count > 0 ? `${page.label}, ${count} ${countLabel}` : page.label}
+                aria-current={isActive ? 'page' : undefined}
+                onClick={() => onPageChange(page.id)}
+                className={`relative inline-flex h-14 w-12 shrink-0 cursor-pointer flex-col items-center justify-center gap-1 rounded-xl transition-colors ${focus} ${
+                  isActive
+                    ? isDarkTheme ? 'bg-teal-400/10 text-teal-300' : 'bg-teal-50 text-teal-800'
+                    : idle
                 }`}
               >
-                {count > 99 ? '99+' : count}
-              </span>
-            </button>
-          );
-        })}
+                {isActive && <span aria-hidden="true" className="absolute -left-2 h-7 w-0.5 rounded-r-full bg-teal-500" />}
+                {page.icon}
+                <span aria-hidden="true" className="max-w-full text-[9px] font-semibold leading-none">{page.shortLabel ?? page.label}</span>
+                {count > 0 && (
+                  <span
+                    aria-hidden="true"
+                    className={`absolute right-0 top-0.5 flex h-4 min-w-4 items-center justify-center rounded-full px-0.5 text-[9px] font-bold leading-none tabular-nums ${
+                      page.id === 'results'
+                        ? isDarkTheme ? 'bg-slate-700 text-slate-100' : 'bg-slate-200 text-slate-700'
+                        : 'bg-rose-500 text-white'
+                    }`}
+                  >
+                    {count > 99 ? '99+' : count}
+                  </span>
+                )}
+              </button>
+            );
+          })}
+        </div>
       </nav>
-      <div className="group relative">
+      <div className={`my-2 h-px w-8 shrink-0 ${isDarkTheme ? 'bg-white/10' : 'bg-black/10'}`} aria-hidden="true" />
+      <div className="group relative shrink-0">
         <button
           type="button"
           aria-label="About stream content"
           aria-describedby="stream-disclaimer"
-          className={`inline-flex h-10 w-10 cursor-help items-center justify-center rounded-lg text-sm font-bold transition-colors ${idle}`}
+          className={`inline-flex h-10 w-10 cursor-help items-center justify-center rounded-xl text-sm font-bold transition-colors ${idle} ${focus}`}
         >
           <svg {...iconProps}>
             <circle cx="12" cy="12" r="9" />
@@ -153,7 +162,7 @@ export function Sidebar({ activePage, onPageChange, counts = {} }: SidebarProps)
         onClick={toggleTheme}
         title={isDarkTheme ? 'Switch to light theme' : 'Switch to dark theme'}
         aria-label={isDarkTheme ? 'Switch to light theme' : 'Switch to dark theme'}
-        className={`inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-lg transition-colors ${idle}`}
+        className={`inline-flex h-10 w-10 shrink-0 cursor-pointer items-center justify-center rounded-xl transition-colors ${idle} ${focus}`}
       >
         {isDarkTheme ? (
           <svg {...iconProps}>

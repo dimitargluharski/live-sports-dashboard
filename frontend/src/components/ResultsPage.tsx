@@ -115,7 +115,6 @@ export function ResultsPage({ games }: ResultsPageProps) {
                     leagueLabel={competition.label}
                     games={competition.games}
                     isDarkTheme={isDarkTheme}
-                    showWinChances={false}
                     muteEnded={false}
                   />
                 ))}

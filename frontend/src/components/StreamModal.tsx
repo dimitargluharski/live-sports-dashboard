@@ -45,7 +45,10 @@ export const StreamModal: React.FC<StreamModalProps> = ({
 
   useEffect(() => {
     const handleEscape = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') onClose();
+      if (e.key === 'Escape') {
+        e.stopPropagation();
+        onClose();
+      }
     };
     if (isOpen) {
       document.addEventListener('keydown', handleEscape);
@@ -100,11 +103,11 @@ export const StreamModal: React.FC<StreamModalProps> = ({
   const modalContent = (
     <>
       <div
-        className="fixed inset-0 z-40 bg-[radial-gradient(circle_at_top,_rgba(56,189,248,0.18),_rgba(15,23,42,0.14)_45%,_rgba(15,23,42,0.22)_100%)] backdrop-blur-[3px] transition-opacity"
+        className="fixed inset-0 z-[60] bg-[radial-gradient(circle_at_top,_rgba(56,189,248,0.18),_rgba(15,23,42,0.14)_45%,_rgba(15,23,42,0.22)_100%)] backdrop-blur-[3px] transition-opacity"
         onClick={onClose}
       />
 
-      <div className="fixed inset-0 z-50 flex items-center justify-center p-4" onClick={onClose}>
+      <div className="fixed inset-0 z-[70] flex items-center justify-center p-4" onClick={onClose}>
         <div className="relative w-full max-w-4xl">
           <button
             onClick={onClose}
